@@ -1,2 +1,2 @@
 # Surah-Fateiha
-With its correct mennings
+With its correct mennings telling
